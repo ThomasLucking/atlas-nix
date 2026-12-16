@@ -13,15 +13,20 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    mini-monitor = {
+      url = "git+file:///Users/thomaslucking/repos/mini-monitor";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, nix-darwin, home-manager, ... }:
+  outputs = { self, nixpkgs, nix-darwin, home-manager, mini-monitor, ... }:
     let
       user = "thomaslucking";
 
       # Builds one Mac: shared darwin modules + the host's own file + home-manager.
       mkHost = hostModule: nix-darwin.lib.darwinSystem {
-        specialArgs = { inherit self user; };
+        specialArgs = { inherit self user mini-monitor; };
         modules = [
           ./modules/darwin
           hostModule

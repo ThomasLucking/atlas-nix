@@ -6,6 +6,7 @@
     ../../modules/darwin/server.nix
     ../../modules/darwin/cloudflared.nix
     ../../modules/darwin/github-runner.nix
+    ../../modules/darwin/mini-monitor.nix
   ];
 
   # Hostname is deliberately not managed here: changing it would also rename

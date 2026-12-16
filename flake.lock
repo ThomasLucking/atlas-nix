@@ -20,6 +20,26 @@
         "type": "github"
       }
     },
+    "mini-monitor": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797439083,
+        "narHash": "sha256-r0OWY1+9QfHWVl3G/qULaKCw9BuY5bF8RJjWRC1y+kk=",
+        "ref": "refs/heads/main",
+        "rev": "a92cdd17b4e730f16e192de42a7c971e7042c5b6",
+        "revCount": 3,
+        "type": "git",
+        "url": "file:///Users/thomaslucking/repos/mini-monitor"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///Users/thomaslucking/repos/mini-monitor"
+      }
+    },
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -60,6 +80,7 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "mini-monitor": "mini-monitor",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs"
       }
