@@ -4,7 +4,7 @@ nix-darwin + home-manager config for the Mac mini.
 
 | Host | Config name | Gets |
 |---|---|---|
-| Mac mini | `Thomass-Mac-mini` | shared packages + dotfiles + Ollama, Colima services |
+| Mac mini | `Thomass-Mac-mini` | shared packages + dotfiles + always-on power settings |
 
 ## Everyday use
 
@@ -26,10 +26,10 @@ Flakes only see files tracked by git, so `git add` new files before switching.
 
 ## Service logs
 
-`~/Library/Logs/{ollama,colima}.{out,err}.log`
-Status: `launchctl list | grep org.nixos`
+Kiri (container engine, not managed by Nix): `~/.kiri/daemon.log`
+Status: `launchctl list | grep dev.kiri`
 
 ## Where data lives
 
-- Ollama models: `~/.ollama`
-- Colima VM + profile: `~/.colima`
+- Kiri settings: `~/.kiri`
+- Kiri VM disk (images, volumes): `~/Library/Application Support/Kiri`

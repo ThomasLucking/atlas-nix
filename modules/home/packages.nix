@@ -5,6 +5,8 @@
   home.packages = with pkgs; [
     # Add personal CLI tools here.
     tree
+    bun
+    uv
   ];
 
   home.file.".docker/cli-plugins/docker-compose".source = "${pkgs.docker-compose}/bin/docker-compose";

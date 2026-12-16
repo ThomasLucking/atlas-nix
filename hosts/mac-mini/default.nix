@@ -1,9 +1,11 @@
-# Mac mini: the always-on machine. Runs Ollama and Colima as services.
+# Mac mini: the always-on machine. Containers run in Kiri (/Applications/Kiri.app),
+# which installs its own launchd agent (dev.kiri.daemon) and is not managed by Nix.
 { ... }:
 {
   imports = [
-    ../../modules/darwin/services.nix
     ../../modules/darwin/server.nix
+    ../../modules/darwin/cloudflared.nix
+    ../../modules/darwin/github-runner.nix
   ];
 
   # Hostname is deliberately not managed here: changing it would also rename
